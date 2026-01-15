@@ -1,0 +1,20 @@
+/* xternal */
+body{
+    background-color: pink;
+    background-image: url("https://cdn-images.dzcdn.net/images/cover/9153a3e88db76b9afcc4e4af0e9c00a5/0x1900-000000-80-0-0.jpg");
+    /* background-image: linear-gradient(120deg, purple; black) */
+    background-repeat: no-repeat; 
+    background-size: cover;
+    height: 100vh;
+}
+h1, h2{
+color: red;
+/* can add more */
+
+}
+.p1{
+    color: rgb(255,255,255);
+}
+.p2{
+    color: purple
+}

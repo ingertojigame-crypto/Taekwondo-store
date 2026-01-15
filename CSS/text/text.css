@@ -1,0 +1,65 @@
+body{
+    background-color: burlywood;
+}
+h1{
+    text-align: center;
+    margin-top: 250px;
+    font-size: 100px;
+    font-family: system-ui;
+    color: blueviolet;
+  
+    font-weight: 700;
+  
+    text-transform:uppercase;
+    /* text-shadow: 4px 4px 4px gray; */
+    transition: all 1s linear;
+}
+h1:hover{
+    color: green;
+    cursor: pointer;
+    font-size: 120px;
+      font-style: italic;
+        text-decoration: underline;
+        letter-spacing: 20px;
+}
+.item {
+    width: 100px;
+    height: 100px;
+    background-color: PINK;
+    margin-top: 10px;
+}
+.item1{
+background-color: red ;
+/* transition: all 2s linear; */
+transition: all 2s ease-in;
+}
+.item1:hover{
+    transform: translateX(500px);
+    background-color: blue;
+}
+.item2:hover{
+    transform: rotate(3turn);
+transition: all 2s linear;
+}
+.item3:hover{
+    background-color: blueviolet;
+    transform: scale(1.4);
+}
+.item4:hover{
+  background-color: brown;
+  transition: all 1s linear;
+  transform: skew(60deg);
+}
+.item5:hover{
+    background-color: aquamarine;
+    transform:translateY(600px) rotate(500turn);
+    transition: all 3s linear;
+}
+.item6{
+     background-color: red;
+}
+.item6:hover{
+    margin: 0px auto;
+    transform: rotateZ('angle');
+    transition: all 2s linear;
+}

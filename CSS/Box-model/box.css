@@ -1,0 +1,30 @@
+body{
+    background-color: gray
+}
+.btn-submit{
+    background-color: green;
+    color: white;
+    border: 1px solid red;
+    width: 100px;
+    height: 100px;
+        border-radiusborder-radius 50% ;
+
+    /* border: none; */
+}
+.btn-reset{
+    background-color: red;
+    color: white;  
+    border: 1px dashed purple;
+ border-radius: 0px 4px 0px 4px;
+}
+.btn-ok{
+    background-color: blue;
+    color: white;
+    border-width: 1px dotted blue;
+    /* border-radius: ; */
+padding: 12px; /*all*/
+padding: 8px 12px; /*top bottom left and right*/
+padding: 8px 12px 8px;/*top, left and right, bottom*/
+padding: 8px 16px 8px 16px;
+margin: 4px
+}

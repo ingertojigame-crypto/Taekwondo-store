@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <script src></script> -->
+</head>
+
+<body>
+
+    <style>
+
+
+    </style>
+
+    <h1>Variable and Operators</h1>
+
+    <script>
+        alert('hello')
+        document.write("HelloJS")
+        console.log("show in console")
+
+        //variable
+        let a = 10;
+        let b = 20;
+        let sum = a + b;
+        console.log('Result' + sum);
+        console.log(`result ${sum}`)
+        let FirstName = 'John';
+        let lastName = 'Çena';
+        console.log(`fullName: ${FirstName} ${lastName}`)
+
+        //var, let , const
+        //var global and can change value, and it uses normal
+        //let local and can change value only in scope
+        //const local and can't value
+        {//scope 
+            var num = 20;
+            //if u forget all just use let only
+            let animal = 'cat';
+            //const : the vlue is still the same
+            const pi = 3.14; 
+            console.log(animal);
+            console.log(pi);
+            let isStudent = true;
+            console.log(typeof(isStudent))
+        }
+        console.log(num);
+    </script>
+</body>
+
+</html>

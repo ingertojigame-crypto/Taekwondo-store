@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <style>
+        h1,
+        h2 {
+            text-align: center;
+            color: red;
+        }
+    </style>
+
+    <h1 id="text"> learn javascript</h1>
+    <h2>Javascript isn't easy</h2>
+    <!-- internal -->
+    <script>
+        let text = document.getElementById("text");
+        text.style.color = "green";
+        text.style.backgroundColor = "red";
+        text.style.textAlign = "center"
+        // // alert("Hello") // alert("Welcome to my website");
+        // document.write("Learn more")
+        // // prompt("What's your name?")
+        // console.log("Kode Academy")
+
+
+        {
+            let text = 10;
+            let firstName = "David "
+            let lastName = "Goggins"
+            console.log("My name is "+ firstName + "" + lastName);
+            document.write("My name is "+ firstName + "" + lastName);
+            document.write(`My name is ${firstName} ${lastName}`);
+            console.log(text);
+        }
+    </script>
+
+</body>
+
+</html>
